@@ -1,0 +1,19 @@
+{
+  "item.nbtcrafting.bit": "Bit",
+  "item.nbtcrafting.byte_tag": "Byte Tag",
+  "item.nbtcrafting.compound_tag": "Compound Tag",
+  "item.nbtcrafting.double_tag": "Double Tag",
+  "item.nbtcrafting.float_tag": "Float Tag",
+  "item.nbtcrafting.int_tag": "Int Tag",
+  "item.nbtcrafting.left_curly": "Left Curly",
+  "item.nbtcrafting.left_square": "Left Square",
+  "item.nbtcrafting.list_tag": "List Tag",
+  "item.nbtcrafting.long_tag": "Long Tag",
+  "item.nbtcrafting.name": "Name",
+  "item.nbtcrafting.right_curly": "Right Curly",
+  "item.nbtcrafting.right_square": "Right Square",
+  "item.nbtcrafting.short_tag": "Short Tag",
+  "item.nbtcrafting.string_tag": "String Tag",
+  "item.nbtcrafting.syntax_error": "Sssyntax Error",
+  "item.nbtcrafting.tag": "Tag"
+}

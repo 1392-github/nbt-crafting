@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "nbtcrafting:right_square"
+    }
+  ],
+  "result": {
+    "item": "nbtcrafting:left_square"
+  }
+}

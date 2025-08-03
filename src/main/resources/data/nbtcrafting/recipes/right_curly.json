@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "nbtcrafting:left_curly"
+    }
+  ],
+  "result": {
+    "item": "nbtcrafting:right_curly"
+  }
+}

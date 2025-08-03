@@ -1,0 +1,49 @@
+/*package com.y1392.mixin;
+
+import com.llamalad7.mixinextras.sugar.Local;
+import com.llamalad7.mixinextras.sugar.ref.LocalRef;
+import com.y1392.NBTCrafting;
+import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.entity.player.PlayerInventory;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.screen.AnvilScreenHandler;
+import net.minecraft.screen.ScreenHandler;
+import net.minecraft.screen.slot.Slot;
+import net.minecraft.text.Text;
+import org.objectweb.asm.Opcodes;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+import org.spongepowered.asm.mixin.injection.callback.LocalCapture;
+
+@Mixin(AnvilScreenHandler.class)
+public abstract class AnvilMixin {
+    @Inject(at = @At(value = "INVOKE", target = "Lnet/minecraft/screen/slot/Slot;hasStack()Z"), method = "setNewItemName", cancellable = true)
+    private void setCustomName(String newItemName, CallbackInfoReturnable<Boolean> cir) {
+        AnvilScreenHandler th = (AnvilScreenHandler)(Object)this;
+        Slot s = th.getSlot(2);
+        if (s.hasStack()) {
+            NBTCrafting.LOGGER.info(String.format("ITEM : %s, MATCH : %s", s.getStack().getItem(), s.getStack().getItem() == NBTCrafting.name));
+            ItemStack ist = s.getStack();
+            if (ist.getItem() == NBTCrafting.name)
+            {
+                NBTCrafting.LOGGER.info("Code Execute Success");
+                NbtCompound nbt = ist.getOrCreateNbt();
+                nbt.putString("name", newItemName);
+                ist.setNbt(nbt);
+                s.setStack(ist);
+                th.updateResult();
+                cir.setReturnValue(true);
+            }
+        }
+    }
+    @Inject(at = @At("HEAD"), method = "updateResult", cancellable = true)
+    void test(CallbackInfo ci) {
+        ci.cancel();
+    }
+}
+*/

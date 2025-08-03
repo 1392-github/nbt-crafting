@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 16,
+  "ingredient": {
+    "item": "nbtcrafting:name"
+  },
+  "result": "nbtcrafting:bit"
+}
